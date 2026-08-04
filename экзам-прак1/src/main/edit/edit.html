@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit User</title>
+    <link rel="stylesheet" href="/src/main/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+
+    <style>
+
+        body {
+            background: #f4f3fa;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+            margin: 0;
+        }
+
+        h1 {
+            color: #2a2840;
+            font-size: 24px;
+            margin: 0 0 26px;
+        }
+
+
+        .formEdit {
+            width: 360px;
+            border-radius: 18px;
+            padding: 32px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            box-shadow: 0 10px 30px rgba(60, 50, 120, .08);
+        }
+
+        .formEdit img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            margin: 0 auto 6px;
+            border: 4px solid #f0eefc;
+            background: #f4f3fa;
+        }
+        .formEdit input {
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .formEdit button {
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            border-radius: 10px;
+            padding: 11px 22px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Edit Page</h1>
+<div class="box">
+  
+<form class="formEdit">
+    <img src="" alt="" name="img">
+    <input type="file" name="file" >
+    <input type="text" name="inpName" placeholder="Name">
+    <input type="text" name="inpEmail" placeholder="Email">
+<button type="submit">Save</button>
+<button type="button" class="back">Back</button>
+
+</form>
+ 
+</div>
+
+    <script src="../edit/edit.js" type="module"></script>
+</body>
+</html>

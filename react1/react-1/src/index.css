@@ -1,0 +1,167 @@
+
+.banner{
+    background-color: #2f4d48;
+    color: #FFFFFF;
+    width: 100%;
+    height: 56px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.nav{
+    max-width: 1200px;
+    margin:  auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+.nav1{
+    display: flex;
+    gap: 40px;
+font-size: 20px;
+color: #1C2436;
+}.btn{
+    width:190px;
+    height:58px;
+    background:white;
+    border:1px solid #dcdcdc;
+    font-size:18px;
+    cursor:pointer;
+}
+.p1{
+    font-size: 20px;
+    font-family: Be Vietnam Pro;
+    font-weight: 400;
+    color: #1C2436;
+    margin-top: 50px;
+}
+.p2{
+    width: 651px;
+    text-align: center;
+    font-size: 70px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1C2436;
+    font-family: Outfit;
+}
+.p3{
+    width: 820px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;
+    color: #1C2436;
+    font-family: Be Vietnam Pro;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.img1{
+    width: 1280px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.p4{
+    width: 350px;
+    font-family: Outfit;
+    font-weight: bold;
+    font-size: 35px;
+}
+.p5{
+    width: 345px;
+    font-family: Be Vietnam Pro;
+    font-weight:400;
+    font-size: 17px;
+}
+.all1{
+    margin: auto;
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+.box1{
+    width: 260px;
+    height: 240px;
+    border: 2px solid rgb(214, 214, 214);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:13px;
+    
+}
+.p6{
+    font-size: 22px;
+    font-weight: 600;
+}
+.p7{
+    width: 210px;
+    font-size: 17px;
+    color: #454C5F;
+    font-family: 400;
+    text-align: center;
+}
+.img2{
+    width: 75px;
+}
+.all-box{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 50px;
+}
+.p9{
+    color: #454C5F;
+}
+.p8{
+    font-size: 50px;
+    font-weight: 600;
+    font-family: Outfit;
+}
+.all2{
+    text-align: center;
+    margin-top: 60px;
+}
+.box2{
+    width: 1060px;
+    height: 56px;
+    background-color: #F6F6F9;
+    margin: auto;
+    margin-top: 40px;
+}
+.p10{
+    text-align: center;
+    padding-top: 15px;
+}
+.all3{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.img7{
+    margin-left: 480px;
+    margin-top:170px;
+}
+.p-ho{
+    display: flex;
+    font-size: 20px;
+    flex-direction: column;
+    font-family: sans-serif;
+}
+.footer{
+    display: flex;
+    color: #FFFFFF;
+    background-color: #2A514C;
+    width: 1120px;
+    justify-content: space-around;
+    margin-left: 150px;
+    padding: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}

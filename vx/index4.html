@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job ad admin</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="side">
+      <a href="./index.html" data-page="main">MAIN</a>
+      <a href="./index3.html" data-page="search">JOB SEARCH</a>
+      <a href="./index4.html" data-page="admin">ADMIN</a>
+      <a href="./index6.html" data-page="applicants">MANAGE APPLICANTS</a>
+    </div>
+
+    <div class="body">
+
+      <div class="head">
+        <h1>Job ad admin</h1>
+        <a class="btn blue" href="./index5.html">CREATE</a>
+      </div>
+
+      <div class="field" style="margin-bottom: 20px;">
+        <label>Search</label>
+        <input id="searchInput" type="text" placeholder="Name, email, etc...">
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Level</th>
+            <th>Location</th>
+            <th>Phone number</th>
+            <th>Application</th>
+            <th>Closing</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+
+      <div class="pages" id="pageBar"></div>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js4.js"></script>
+</body>
+</html>

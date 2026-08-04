@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="box">
+        <button class="add">+ Add</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>Images</th>
+                    <th>Name</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody class="tbody"></tbody>
+        </table>
+        <div>
+            <button class="prev">Prev</button>
+            <button class="next">Next</button>
+        </div>
+    </div>
+
+    <!-- Add -->
+    <dialog class="dialogAdd">
+        <div class="addHeader">
+            <h3>Add New User</h3>
+            <button type="button" class="cancelX cancel">&#x2715;</button>
+        </div>
+        <form class="formAdd">
+            <div>
+                <label>Full Name</label>
+                <input type="text" name="inpName" placeholder="Jane Doe">
+            </div>
+            <div>
+                <label>Avatar URL</label>
+                <input type="text" name="inpImg" placeholder="https://...">
+            </div>
+            <div>
+                <label>Status</label>
+                <select name="inpStatus">
+                    <option value="true">Online</option>
+                    <option value="false">Offline</option>
+                </select>
+            </div>
+            <div class="addFooter">
+                <button type="button" class="cancelBtn cancel">Cancel</button>
+                <button type="submit" class="addBtn">Add User</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Edit -->
+    <dialog class="dialogEdit">
+        <div class="editHeader">
+            <h3>Edit User Details</h3>
+            <button type="button" class="closeBtn close">&#x2715;</button>
+        </div>
+        <div class="editPreview">
+            <div class="avatarWrap">
+                <img id="previewAvatar" src="" alt="">
+                <span class="statusDot" id="statusDot"></span>
+            </div>
+            <div>
+                <p class="previewName" id="previewName">—</p>
+                <p class="previewStatus" id="previewStatus">—</p>
+            </div>
+        </div>
+        <form class="formEdit">
+            <div>
+                <label>Full Name</label>
+                <input type="text" name="inpName" placeholder="Full Name">
+            </div>
+            <div>
+                <label>Avatar URL</label>
+                <input type="text" name="inpImg" placeholder="Avatar URL">
+            </div>
+            <div>
+                <label>Status</label>
+                <select name="statusS">
+                    <option value="true">Online</option>
+                    <option value="false">Offline</option>
+                </select>
+            </div>
+            <div class="editFooter">
+                <button type="button" class="cancelBtn close">Cancel</button>
+                <button type="submit" class="saveBtn">Save Changes</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Delete -->
+    <dialog class="dialogDelete">
+        <div class="deleteHeader">
+            <div class="deleteIcon">⚠️</div>
+            <h3>Delete User</h3>
+        </div>
+        <div class="deleteBody">
+            Are you sure you want to delete <span id="deleteName"></span>? This action cannot be undone.
+        </div>
+        <div class="deleteFooter">
+            <button type="button" class="cancelDel">Cancel</button>
+            <button type="button" class="confirmDel">🗑 Delete</button>
+        </div>
+    </dialog>
+
+    <!-- Info -->
+    <dialog class="dialogInfo"></dialog>
+
+    <script src="./index.js"></script>
+</body>
+</html>

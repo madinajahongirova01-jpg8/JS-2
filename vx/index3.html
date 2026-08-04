@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job search</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="side">
+      <a href="./index.html" data-page="main">MAIN</a>
+      <a href="./index3.html" data-page="search">JOB SEARCH</a>
+      <a href="./index4.html" data-page="admin">ADMIN</a>
+      <a href="./index6.html" data-page="applicants">MANAGE APPLICANTS</a>
+    </div>
+
+    <div class="body">
+      <h1>Job ads</h1>
+      <hr class="line">
+
+      <div class="filters">
+        <div class="field">
+          <label>Category</label>
+          <select id="categorySelect">
+            <option value="all">All category</option>
+            <option value="Frontend">Frontend</option>
+            <option value="Backend">Backend</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Experience level</label>
+          <select id="levelSelect">
+            <option value="all">All level</option>
+            <option value="Junior">Junior</option>
+            <option value="Middle">Middle</option>
+            <option value="Senior">Senior</option>
+            <option value="Full-stack">Full-stack</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+
+  </div>
+
+  <script type="module" src="./js3.js"></script>
+</body>
+</html>

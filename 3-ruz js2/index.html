@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div>
+        <input type="text" placeholder="Search...." class="search">
+        <select class="selectStatus">
+            <option value="All">All</option>
+            <option value="true">Verified</option>
+            <option value="false">Rejected</option>
+        </select>
+         <button class="add">+ Add</button>
+    </div>
+   
+    <table>
+        <thead>
+            <tr>
+                <td>ID</td>
+                <td>Avatar</td>
+                <td>Name</td>
+                <td>Phone</td>
+                <td>Age</td>
+                <td>Country</td>
+                <td>Status</td>
+                <td>Actions</td>
+            </tr>
+        </thead>
+        <tbody class="tbody"></tbody>
+    </table>
+        <dialog class="dialogEdit">
+        <input type="text" class="inpImg" placeholder="Image URL">
+        <input type="text" class="inpName" placeholder="Name">
+        <input type="text" class="inpEmail" placeholder="Email">
+        <input type="tel" class="inpPhone" placeholder="Phone">
+        <input type="number" class="inpAge" placeholder="Age">
+        <input type="text" class="inpCountry" placeholder="Country">
+        <select class="inpStatus">
+            <option value="true">Verified</option>
+            <option value="false">Rejected</option>
+        </select>
+        <button class="saveEdit">Save</button>
+        <button class="saveClose">Close</button>
+    </dialog>
+
+    <dialog class="dialogAdd">
+        <input type="text" class="addImg" placeholder="Img URL">
+        <input type="text" class="addName" placeholder="Name">
+        <input type="text" class="addEmail" placeholder="Email">
+        <input type="text" class="addPhone" placeholder="Phone">
+        <input type="text" class="addAge" placeholder="Age">
+        <input type="text" class="addCountry" placeholder="Country">
+        <select class="addStatus">
+            <option value="true">Verified</option>
+            <option value="false">Rejected</option>
+        </select>
+        <button class="save">Save</button>
+        <button class="close">Close</button>
+    </dialog>
+
+    <dialog class="dialogInfo"></dialog>
+    <script src="./index.js"></script>
+</body>
+</html>

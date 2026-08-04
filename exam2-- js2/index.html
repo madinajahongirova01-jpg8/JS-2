@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="box">
+        <div class="top-panel">
+            <button class="add">+ Add Product</button>
+            <select style="width: 100px;">All</select>
+            <input type="text" class="search-inp" placeholder="Search 9 records...">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Detial</th>
+                    <th>CETEGORIES</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody class="tbody"></tbody>
+        </table>
+        
+    </div>
+
+    <dialog class="dialogAdd">
+        <form class="formAdd">
+            <h3>Add New User</h3>
+            <input type="text" name="inpImg" placeholder="Enter product name">
+            <input type="text" name="inpName" placeholder="Enret product description" >
+            <button type="submit">Add new product</button>
+            <button type="button" class="cancel">Cancel</button>
+        </form>
+    </dialog>
+
+    <dialog class="dialogEdit">
+        <form class="formEdit">
+            <h3>Edit User</h3>
+            <input type="text" name="inpImg" placeholder="nret product description">
+            <input type="text" name="inpName" placeholder="Enret product description" >
+            <select name="statusS">
+                <option value="true">In Stock</option>
+                <option value="false">Out of Stock</option>
+            </select>
+            <button type="submit">Add new product</button>
+            <button type="button" class="close">Cencel</button>
+        </form>
+    </dialog>
+
+     <dialog class="dialogInfo"></dialog>
+
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="./style.css">
+<script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+</head>
+<body>
+
+<div class="Container">
+
+    <header class="Header">
+        <div class="Logo">
+            <span>🌱</span>npx json-server jsonserver/db.json
+            <span>GREENSHOP</span>
+        </div>
+        <nav class="Nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="./cart.html">Plant Care</a>
+            <a href="#">Blogs</a>
+        </nav>
+        <div class="Actions">
+            <button class="IconBtn">🔍</button>
+            <button class="IconBtn">🛒<span class="Badge">0</span></button>
+            <button class="LoginBtn">Login</button>
+        </div>
+    </header>
+
+    <section class="Hero">
+        <div class="HeroText">
+            <p class="Small">WELCOME TO GREENSHOP</p>
+            <h1>LET'S MAKE A <span>BETTER PLANET</span></h1>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants. Use our plants to create an unique Urban Jungle. Order your favorite plants!</p>
+            <button class="BtnGreen">SHOP NOW</button>
+        </div>
+        <div class="HeroImg">
+            <img src="/img/01 1.png">
+        </div>
+    </section>
+
+    <div class="Main">
+
+        <aside class="Sidebar">
+            <h3>Categories</h3>
+            <ul class="CategoryList">
+                <li class="active"><span>House Plants</span><span>(33)</span></li>
+                <li><span>Potter Plants</span><span>(12)</span></li>
+                <li><span>Seeds</span><span>(65)</span></li>
+                <li><span>Small Plants</span><span>(39)</span></li>
+                <li><span>Big Plants</span><span>(23)</span></li>
+                <li><span>Succulents</span><span>(17)</span></li>
+                <li><span>Trerariums</span><span>(19)</span></li>
+                <li><span>Gardening</span><span>(13)</span></li>
+                <li><span>Accessories</span><span>(18)</span></li>
+            </ul>
+
+            <div class="PriceBox">
+                <h3>Price Range</h3>
+                <input type="range" min="39" max="1230">
+                <p>Price: $39 — $1230</p>
+                <button class="BtnGreen">Filter</button>
+            </div>
+        </aside>
+
+        <div class="Content">
+            <div class="ContentTop">
+                <div class="Tabs">
+                    <span class="active">All Plants</span>
+                    <span>New Arrivals</span>
+                    <span>Sale</span>
+                </div>
+                <div>Short by: Default sorting ▾</div>
+            </div>
+             <div class="ProductGrid" id="ProductGrid">
+                <div class="Card">
+                    <img src="/img/image 1.png">
+                    <div class="Info">
+                        <h4>Barberton Daisy</h4>
+                        <span class="Price">$119.00</span>
+                    </div>
+                </div>
+                <div class="Card">
+                    <img src="/img/product-21-320x320 1.png">
+                    <div class="Info">
+                        <h4>Angel Wing Begonia</h4>
+                        <span class="Price">$169.00</span>
+                    </div>
+                </div>
+                <div class="Card">
+                    <span class="Discount">13% OFF</span>
+                    <img src="/img/image 2 (1).png" >
+                    <div class="Info">
+                        <h4>African Violet</h4>
+                        <span class="Price">$199.00</span>
+                        <span class="OldPrice">$229.00</span>
+                    </div>
+                </div>
+                <div class="Card">
+                    <img src="/img/01 3.png" >
+                    <div class="Info">
+                        <h4>Beach Spider Lily</h4>
+                        <span class="Price">$129.00</span>
+                    </div>
+                </div>
+                <div class="Card">
+                    <img src="/img/image 7.png">
+                    <div class="Info">
+                        <h4>Blushing Bromeliad</h4>
+                        <span class="Price">$139.00</span>
+                    </div>
+                </div>
+                <div class="Card">
+                    <img src="/img/image 8.png">
+                    <div class="Info">
+                        <h4>Aluminum Plant</h4>
+                        <span class="Price">$179.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="SaleBanner">
+                <h2>Super Sale</h2>
+                <p>UP TO 75% OFF</p>
+                <img src="/img/01 2.png" alt="">
+            </div>
+
+            <div class="Pagination">
+                <span class="active">1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>›</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="Blog">
+        <h2>Our Blog Posts</h2>
+        <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+       <div class="BlogGrid">
+    <div class="BlogCard">
+        <img src="https://loremflickr.com/400/250/cactus,succulent?lock=101" >
+        <p class="Date">September 12 | Read in 6 minutes</p>
+        <h4>Cactus & Succulent Care Tips</h4>
+        <p>Cacti are succulents are easy care plants for any home or patio.</p>
+        <a href="#">Read More →</a>
+    </div>
+    <div class="BlogCard">
+        <img src="https://loremflickr.com/400/250/succulent,pot?lock=102" >
+        <p class="Date">September 13 | Read in 2 minutes</p>
+        <h4>Top 10 Succulents for Your Home</h4>
+        <p>Best in hanging baskets. Prefers medium to high light.</p>
+        <a href="#">Read More →</a>
+    </div>
+    <div class="BlogCard">
+        <img src="https://loremflickr.com/400/250/cacti,garden?lock=103">
+        <p class="Date">September 15 | Read in 3 minutes</p>
+        <h4>Cacti & Succulent Care Tips</h4>
+        <p>Cacti and succulents thrive in containers and because most are..</p>
+        <a href="#">Read More →</a>
+    </div>
+    <div class="BlogCard">
+        <img src="https://loremflickr.com/400/250/houseplant,room?lock=104" >
+        <p class="Date">September 15 | Read in 2 minutes</p>
+        <h4>Best Houseplants Room By Room</h4>
+        <p>The benefits of houseplants are endless. In addition to..</p>
+        <a href="#">Read More →</a>
+    </div>
+</div>
+    </section>
+
+    <div class="FooterTop">
+        <div class="IconCol">
+            <div class="Circle">🌵</div>
+            <h4>Garden Care</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="IconCol">
+            <div class="Circle">🪴</div>
+            <h4>Plant Renovation</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="IconCol">
+            <div class="Circle">💧</div>
+            <h4>Watering Graden</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="NewsLetter">
+            <h4>Would you like to join newsletters?</h4>
+            <div class="NewsLetterForm">
+                <input type="email" placeholder="enter your email address...">
+                <button>Join</button>
+            </div>
+            <p>We usually post offers and challenges in newsletter. We're your online houseplant destination.</p>
+        </div>
+    </div>
+
+    <div class="FooterAddress">
+        <div class="LogoSmall">🌱 GREENSHOP</div>
+        <div class="Item">📍 70 West Buckingham Ave. Farmingdale, NY 11735</div>
+        <div class="Item">✉️ contact@greenshop.com</div>
+        <div class="Item">📞 +88 01911 717 490</div>
+    </div>
+
+    <div class="FooterLinks">
+        <div>
+            <h4>My Account</h4>
+            <ul>
+                <li>My Account</li>
+                <li>Our stores</li>
+                <li>Contact us</li>
+                <li>Career</li>
+                <li>Specials</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Help & Guide</h4>
+            <ul>
+                <li>Help Center</li>
+                <li>How to Buy</li>
+                <li>Shipping & Delivery</li>
+                <li>Product Policy</li>
+                <li>How to Return</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Categories</h4>
+            <ul>
+                <li>House Plants</li>
+                <li>Potter Plants</li>
+                <li>Seeds</li>
+                <li>Small Plants</li>
+                <li>Accessories</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Social Media</h4>
+            <div class="SocialIcons">
+                <span>f</span><span>ig</span><span>tw</span><span>in</span><span>yt</span>
+            </div>
+            <h4>We accept</h4>
+            <div class="PaymentIcons">
+                <span>PayPal</span><span>MC</span><span>VISA</span><span>AMEX</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="Copyright">© 2021 GreenShop. All Rights Reserved.</div>
+
+</div>
+<script src="/js/index.js"></script>
+
+</body>
+</html

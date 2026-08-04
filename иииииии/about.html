@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>comfy | About</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./products.html">Products</a>
+      <a href="./about.html">About</a>
+    </nav>
+    <div class="logo">comfy</div>
+    <button class="cart-btn" id="cartBtn">
+          </button>
+  </header>
+
+  <div class="breadcrumb">Home <span>/ About</span></div>
+
+  <div class="about-content">
+    <h2 class="section-heading" style="text-align:left; margin-top:0;">Our history</h2>
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat accusantium
+      sapiente tempora sed esse deserunt eaque excepturi, delectus error accusamus
+      vel eligendi, omnis beatae. Quisquam, dicta. Eos quod quisquam esse recusandae
+      vitae neque dolore, obcaecati incidunt sesequi blanditiis est exercitationem
+      molestiae delectus saepe odio eligendi modi porro eaque in libero minus unde
+      sapiente consectetur architecto. Ullam rerum, nemo iste ex, eaque perspiciatis
+      nisi, eum totam velit saepe sed quos similique amet. Ex, voluptate accusamus
+      nesciunt totam vitae iste este.
+    </p>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="">
+    <div class="cart-drawer-header">
+      <h2>Your Bag</h2>
+      <button class="cart-close" id="cartCloseBtn">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn-primary">CHECKOUT</button>
+    </div>
+  </div>
+
+  <footer></footer>
+
+  <script type="module">
+    import { initCartUI } from "./js/cart.js";
+    initCartUI();
+  </script>
+</body>
+</html>

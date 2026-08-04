@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        img{
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+        }
+        .green{
+            color: green;
+        }
+
+        .red{
+            color: red;
+        }
+        table{
+            width: 80%;
+            border: 1px solid #dfd5d5;
+            box-shadow: 1px 1px 1px #ccc;
+            border-collapse: collapse;
+        }
+        td{
+            border-bottom: 1px solid #ccc;
+            padding: 0px 15px;
+        }
+        th{
+            background: #eee;
+            border-bottom: 2px solid #ccc;
+            padding: 10px 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <button class="add">+ Add</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>Images</th>
+                    <th>Name</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody class="tbody"></tbody>
+        </table>
+        <div>
+            <button class="prev">Prev</button>
+            <button class="next">Next</button>
+        </div>
+        
+    </div>
+
+    <!-- Add   -->
+    <dialog class="dialogAdd">
+        <form class="formAdd">              
+            <input type="text" name="inpImg" placeholder="Avatar">
+            <input type="text" name="inpName" placeholder="Name">
+            <button type="submit">Save</button>
+            <button type="button" class="cancel">Cancel</button>
+        </form>
+    </dialog>
+
+     <!-- Edit -->
+    <dialog class="dialogEdit">
+        <form class="formEdit">
+            <input type="text" name="inpImg" placeholder="Avatar">
+            <input type="text" name="inpName" placeholder="Name">
+            <select name="statusS">
+                <option value="true">Active</option>
+                <option value="false">Inactive</option>
+            </select>
+            <button type="submit">Save</button>
+            <button type="button" class="close">Close</button>
+        </form>
+    </dialog>
+
+    <!-- Info  -->
+    <dialog class="dialogInfo"></dialog>
+
+    <script src="./index.js"></script>
+
+</body>
+</html>

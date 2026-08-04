@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jobs</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+  <h1>Job listings</h1>
+
+  <div class="top">
+    <input id="search" type="text" placeholder="Search by title...">
+    <select id="sort">
+      <option value="none">Sort</option>
+      <option value="az">Title A-Z</option>
+      <option value="za">Title Z-A</option>
+    </select>
+    <button class="btn-add" id="addBtn">+ Add job</button>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="page-bar">
+    <button id="prevBtn">‹ Prev</button>
+    <span id="pageLabel">1 / 1</span>
+    <button id="nextBtn">Next ›</button>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <h2 id="modalHeading">Add New Job</h2>
+
+      <label for="modalTitleInput">Job Title</label>
+      <input id="modalTitleInput" type="text" placeholder="e.g. Frontend Developer">
+
+      <label for="modalDescInput">Description</label>
+      <textarea id="modalDescInput" placeholder="Lorem ipsum dolor sit amet..."></textarea>
+
+      <label for="modalLevelInput">Level</label>
+      <select id="modalLevelInput">
+        <option value="Junior">Junior</option>
+        <option value="Mid">Mid</option>
+        <option value="Senior">Senior</option>
+      </select>
+
+      <div class="modal-actions">
+        <button class="btn-cancel" id="modalCancelBtn">Cancel</button>
+        <button class="btn-save" id="modalSaveBtn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="top-bar">
+        <button class="add">+ Add</button>
+    </div>
+    
+    <div class="box"></div>
+
+    <dialog class="dialogAdd">
+        <form class="formAdd">
+            <input type="file" name="image">
+            <input type="text" name="inpName" placeholder="Name">
+            <input type="text" name="inpDesc" placeholder="Description">
+            <button type="submit">Submit</button>
+            <button type="button" class="cancel">Cancel</button>
+        </form>
+    </dialog>
+
+    <dialog class="dialogEdit">
+        <form class="formEdit">
+            <input type="text" name="inpName" placeholder="Name">
+            <input type="text" name="inpDesc" placeholder="Description">
+            <button type="submit">Submit</button>
+            <button type="button" class="close">Cancel</button>
+        </form>
+    </dialog>
+
+    <dialog class="dialogInfo">
+        <img class="infoImage" src="" alt="">
+        <h1 class="infoName"></h1>
+        <p class="infoDesc"></p>
+        <button type="button" class="closeInfo">Close</button>
+    </dialog>
+
+    <script src="../dist/main.js"></script>
+</body>
+</html>

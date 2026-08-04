@@ -1,0 +1,655 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { color: #333; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+.Container { width: 1200px; max-width: 92%; margin: 0 auto; }
+
+.Header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 0; border-bottom: 1px solid #eee;
+}
+.Logo { display: flex; align-items: center; gap: 8px; font-weight: bold; font-size: 20px; color: #2e7d32; }
+.Nav { display: flex; gap: 35px; }
+.Nav a { font-weight: 500; color: #333; transition: color .2s; }
+.Nav a:hover { color: #2e7d32; }
+.Nav a.active { color: #2e7d32; border-bottom: 2px solid #2e7d32; padding-bottom: 5px; }
+.Actions { display: flex; align-items: center; gap: 20px; }
+.IconBtn { position: relative; background: none; border: none; font-size: 18px; cursor: pointer; transition: transform .2s; }
+.IconBtn:hover { transform: scale(1.15); }
+.Badge {
+    position: absolute; top: -8px; right: -8px; background: #2e7d32; color: #fff; font-size: 10px;
+    border-radius: 50%; width: 16px; height: 16px; display: flex; align-items: center; justify-content: center;
+}
+.LoginBtn {
+    background: #2e7d32; color: #fff; border: none; padding: 10px 20px;
+    border-radius: 5px; cursor: pointer; font-size: 14px; transition: background .2s;
+}
+.LoginBtn:hover { background: #256428; }
+
+.Breadcrumb { padding: 20px 0; color: #666; font-size: 14px; }
+.Breadcrumb span.current { color: #333; font-weight: bold; }
+
+.Hero {
+    display: flex; align-items: center; justify-content: space-between;
+    background: #f7f7f7; padding: 60px 40px; margin-top: 20px; border-radius: 5px; gap: 30px;
+}
+.HeroText { max-width: 480px; }
+.HeroText .Small { color: #555; font-size: 13px; letter-spacing: 1px; margin-bottom: 15px; }
+.HeroText h1 { font-size: 42px; line-height: 1.2; margin-bottom: 20px; }
+.HeroText h1 span { color: #2e7d32; }
+.HeroText p { color: #666; margin-bottom: 25px; }
+.HeroImg img { width: 380px; }
+
+.BtnGreen {
+    display: inline-block; background: #2e7d32; color: #fff;
+    padding: 14px 28px; border-radius: 5px; font-weight: bold; border: none; cursor: pointer; transition: background .2s;
+}
+.BtnGreen:hover { background: #256428; }
+.BtnOutline {
+    background: #fff; color: #2e7d32; border: 1px solid #2e7d32; padding: 12px 22px;
+    border-radius: 5px; font-weight: bold; cursor: pointer; transition: all .2s;
+}
+.BtnOutline:hover { background: #2e7d32; color: #fff; }
+
+.Main { display: flex; gap: 30px; margin-top: 40px; }
+.Sidebar { width: 260px; flex-shrink: 0; }
+.Sidebar h3 { margin-bottom: 15px; }
+.CategoryList li { display: flex; justify-content: space-between; padding: 8px 0; color: #555; cursor: pointer; transition: color .2s; }
+.CategoryList li:hover { color: #2e7d32; }
+.CategoryList li.active { color: #2e7d32; font-weight: bold; }
+
+.PriceBox { margin-top: 30px; }
+.PriceBox input[type=range] { width: 100%; }
+.PriceBox p { margin: 10px 0; color: #555; font-size: 14px; }
+
+.Content { flex: 1; }
+.ContentTop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.Tabs { display: flex; gap: 25px; }
+.Tabs span { cursor: pointer; color: #555; padding-bottom: 8px; transition: color .2s; }
+.Tabs span:hover { color: #2e7d32; }
+.Tabs span.active { color: #2e7d32; border-bottom: 2px solid #2e7d32; font-weight: bold; }
+
+.SaleBanner {
+    background: #e8f5e9; border-radius: 5px; padding: 30px 20px; text-align: center; margin-top: 30px;
+}
+.SaleBanner h2 { color: #2e7d32; font-size: 26px; }
+.SaleBanner p { margin: 5px 0 15px; font-weight: bold; }
+
+.Pagination { display: flex; justify-content: flex-end; gap: 8px; margin-top: 30px; }
+.Pagination span {
+    width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;
+    border: 1px solid #ddd; border-radius: 4px; cursor: pointer; font-size: 14px; transition: all .2s;
+}
+.Pagination span:hover { border-color: #2e7d32; color: #2e7d32; }
+.Pagination span.active { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+
+.ProductGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.ProductGrid.Cols5 { grid-template-columns: repeat(5, 1fr); }
+.Card {
+    border: 1px solid #eee; border-radius: 5px; overflow: hidden; position: relative; cursor: pointer;
+    transition: box-shadow .2s, transform .2s;
+}
+.Card:hover { box-shadow: 0 8px 20px rgba(0,0,0,.08); transform: translateY(-4px); }
+.Card .Discount {
+    position: absolute; top: 10px; left: 10px;
+    background: #2e7d32; color: #fff; font-size: 12px; padding: 3px 8px; border-radius: 3px;
+}
+.Card img { width: 100%; height: 220px; object-fit: cover; transition: transform .3s; }
+.Card:hover img { transform: scale(1.06); }
+.Card .Info, .Card .CardInfo { padding: 15px; }
+.Card .Info h4, .Card .CardInfo h4 { font-size: 15px; margin-bottom: 5px; font-weight: 500; }
+.Card .Price, .Card .CardPrice { color: #2e7d32; font-weight: bold; }
+.Card .OldPrice { color: #999; text-decoration: line-through; font-size: 13px; margin-left: 8px; }
+
+.Blog { margin-top: 60px; text-align: center; }
+.Blog h2 { font-size: 28px; margin-bottom: 10px; }
+.Blog p { color: #666; margin-bottom: 40px; }
+.BlogGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: left; }
+.BlogCard img { border-radius: 5px; margin-bottom: 12px; height: 150px; object-fit: cover; }
+.BlogCard .Date { color: #2e7d32; font-size: 12px; margin-bottom: 8px; }
+.BlogCard h4 { font-size: 15px; margin-bottom: 8px; }
+.BlogCard p { color: #777; font-size: 13px; margin-bottom: 8px; }
+
+.ProductDetails { display: flex; gap: 40px; margin-bottom: 60px; }
+.Gallery { display: flex; gap: 15px; }
+.Thumbs { display: flex; flex-direction: column; gap: 12px; }
+.Thumbs img {
+    width: 70px; height: 70px; object-fit: cover; border: 2px solid #eee;
+    border-radius: 4px; cursor: pointer; transition: border-color .2s;
+}
+.Thumbs img:hover, .Thumbs img.active { border-color: #2e7d32; }
+.MainImg {
+    width: 380px; height: 420px; border: 1px solid #eee; border-radius: 5px;
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.MainImg img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.MainImg:hover img { transform: scale(1.08); }
+
+.Info h1 { font-size: 26px; margin-bottom: 10px; }
+.Price { color: #2e7d32; font-size: 22px; font-weight: bold; margin-bottom: 10px; }
+.Rating { color: #f5a623; margin-bottom: 20px; font-size: 14px; }
+.Rating span.gray { color: #888; }
+.Info h4 { margin-bottom: 8px; }
+.Info p.desc { color: #666; margin-bottom: 20px; line-height: 1.5; }
+
+.Sizes { display: flex; gap: 10px; margin-bottom: 20px; }
+.Sizes span {
+    width: 36px; height: 36px; border: 1px solid #ddd; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all .2s;
+}
+.Sizes span:hover { border-color: #2e7d32; color: #2e7d32; }
+.Sizes span.active { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+
+.BuyRow { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.HeartBtn {
+    width: 42px; height: 42px; border: 1px solid #ddd; border-radius: 5px; background: #fff;
+    cursor: pointer; transition: all .2s;
+}
+.HeartBtn:hover { border-color: #2e7d32; color: #2e7d32; }
+
+.MetaInfo p { color: #666; font-size: 14px; margin-bottom: 6px; }
+.Share { display: flex; align-items: center; gap: 10px; margin-top: 15px; }
+.Share span.icon {
+    width: 30px; height: 30px; border: 1px solid #ddd; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 13px; cursor: pointer; transition: all .2s;
+}
+.Share span.icon:hover { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+
+.DescTabs { display: flex; gap: 30px; border-bottom: 1px solid #eee; margin-bottom: 20px; }
+.DescTabs span { padding-bottom: 12px; cursor: pointer; color: #555; font-weight: 500; transition: color .2s; }
+.DescTabs span:hover { color: #2e7d32; }
+.DescTabs span.active { color: #2e7d32; border-bottom: 2px solid #2e7d32; }
+.DescContent p { color: #666; line-height: 1.7; margin-bottom: 15px; }
+.DescContent h4 { margin: 20px 0 8px; }
+
+.Related { margin-top: 60px; }
+.Related h2 { margin-bottom: 25px; font-size: 22px; }
+
+.QtyBox { display: flex; align-items: center; gap: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.QtyBox button {
+    background: none; border: none; padding: 8px 14px; cursor: pointer; font-size: 16px; transition: background .2s;
+}
+.QtyBox button:hover { background: #f0f0f0; }
+.QtyBox span { padding: 0 15px; }
+.CartTable .QtyBox { border: none; gap: 10px; }
+.CartTable .QtyBox button {
+    width: 26px; height: 26px; border-radius: 50%; background: #2e7d32; color: #fff; padding: 0;
+}
+.CartTable .QtyBox button:hover { background: #256428; }
+
+.CartLayout { display: flex; gap: 40px; align-items: flex-start; margin-bottom: 60px; }
+.CartTable { flex: 1; border-collapse: collapse; width: 100%; }
+.CartTable th { text-align: left; padding-bottom: 15px; color: #666; font-size: 14px; border-bottom: 1px solid #eee; }
+.CartTable td { padding: 15px 10px 15px 0; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+.ProductCell { display: flex; align-items: center; gap: 12px; }
+.ProductCell img { width: 55px; height: 55px; object-fit: cover; border-radius: 4px; }
+.ProductCell .Sku { color: #999; font-size: 12px; }
+.PriceCell { color: #555; }
+.TotalCell { color: #2e7d32; font-weight: bold; }
+.DeleteBtn { background: none; border: none; cursor: pointer; font-size: 16px; color: #999; transition: color .2s; }
+.DeleteBtn:hover { color: #e53935; }
+
+.CartTotals, .OrderBox { width: 340px; border: 1px solid #eee; border-radius: 6px; padding: 25px; flex-shrink: 0; }
+.CartTotals h3, .OrderBox h3 { margin-bottom: 15px; }
+.CouponRow { display: flex; margin-bottom: 20px; }
+.CouponRow input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 4px 0 0 4px; outline: none; }
+.CouponRow button {
+    background: #2e7d32; color: #fff; border: none; padding: 0 18px; border-radius: 0 4px 4px 0;
+    cursor: pointer; transition: background .2s;
+}
+.CouponRow button:hover { background: #256428; }
+.CouponLink { font-size: 13px; margin: 15px 0; color: #666; }
+.CouponLink span { color: #2e7d32; cursor: pointer; }
+.CouponLink span:hover { text-decoration: underline; }
+
+.TotalsRow { display: flex; justify-content: space-between; padding: 8px 0; color: #555; font-size: 14px; }
+.TotalsRow.green { color: #2e7d32; font-size: 12px; }
+.TotalsRow.final { border-top: 1px solid #eee; margin-top: 10px; padding-top: 15px; font-weight: bold; font-size: 17px; color: #333; }
+.TotalsRow.final span:last-child { color: #2e7d32; }
+
+.CheckoutBtn, .PlaceOrderBtn {
+    width: 100%; background: #2e7d32; color: #fff; border: none; padding: 14px;
+    border-radius: 5px; font-weight: bold; cursor: pointer; margin-top: 20px; font-size: 15px; transition: background .2s;
+}
+.CheckoutBtn:hover, .PlaceOrderBtn:hover { background: #256428; }
+.ContinueLink { display: block; text-align: center; margin-top: 12px; color: #2e7d32; cursor: pointer; }
+.ContinueLink:hover { text-decoration: underline; }
+
+.OrderRow {
+    display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #f0f0f0;
+}
+.OrderRow img { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; }
+.OrderRow .Name { font-size: 14px; }
+.OrderRow .Sku { font-size: 11px; color: #999; }
+.OrderRow .Sub { margin-left: auto; color: #2e7d32; font-weight: bold; font-size: 14px; }
+
+.CheckoutLayout { display: flex; gap: 50px; align-items: flex-start; margin-bottom: 60px; }
+.BillingForm { flex: 1.3; }
+.BillingForm h3 { margin-bottom: 20px; }
+.FormRow { display: flex; gap: 20px; margin-bottom: 15px; }
+.FormGroup { flex: 1; }
+.FormGroup label { display: block; font-size: 13px; margin-bottom: 6px; color: #444; }
+.FormGroup label .req { color: #e53935; }
+.FormGroup input, .FormGroup select, .FormGroup textarea {
+    width: 100%; padding: 11px; border: 1px solid #ddd; border-radius: 4px;
+    outline: none; font-size: 14px; transition: border-color .2s;
+}
+.FormGroup input:hover, .FormGroup select:hover, .FormGroup textarea:hover,
+.FormGroup input:focus, .FormGroup select:focus, .FormGroup textarea:focus { border-color: #2e7d32; }
+.FormGroup textarea { resize: vertical; min-height: 90px; }
+
+.ShipToggle { display: flex; align-items: center; gap: 8px; margin: 20px 0; cursor: pointer; }
+.ShipToggle .Dot { width: 16px; height: 16px; border: 2px solid #2e7d32; border-radius: 50%; }
+
+.PaymentMethod { margin-top: 20px; }
+.PaymentMethod h4 { margin-bottom: 12px; }
+.PayOption {
+    display: flex; align-items: center; gap: 10px; border: 1px solid #ddd; border-radius: 5px;
+    padding: 12px 15px; margin-bottom: 10px; cursor: pointer; transition: border-color .2s;
+}
+.PayOption:hover { border-color: #2e7d32; }
+.PayOption.active { border-color: #2e7d32; background: #f4faf4; }
+.PayOption .Dot { width: 16px; height: 16px; border: 2px solid #bbb; border-radius: 50%; flex-shrink: 0; }
+.PayOption.active .Dot { border-color: #2e7d32; background: #2e7d32; }
+
+.Overlay {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5);
+    align-items: center; justify-content: center; z-index: 100;
+}
+.Overlay.show { display: flex; }
+.Modal {
+    background: #fff; width: 480px; max-width: 90%; border-radius: 8px; padding: 30px;
+    position: relative; text-align: center; animation: pop .25s ease;
+}
+.Modal .CloseBtn {
+    position: absolute; top: 15px; right: 18px; background: none; border: none;
+    font-size: 18px; cursor: pointer; color: #999; transition: color .2s;
+}
+.Modal .CloseBtn:hover { color: #2e7d32; }
+.ModalIcon { font-size: 40px; margin-bottom: 10px; }
+.Modal h2 { color: #2e7d32; margin-bottom: 5px; }
+.Modal p.sub { color: #666; margin-bottom: 20px; font-size: 14px; }
+
+.ModalMeta {
+    display: flex; justify-content: space-between; border-top: 1px solid #eee; border-bottom: 1px solid #eee;
+    padding: 15px 0; margin-bottom: 15px; text-align: left; font-size: 13px;
+}
+.ModalMeta div span { display: block; color: #999; font-size: 11px; }
+
+.ModalOrder { text-align: left; margin-bottom: 15px; }
+.ModalOrder .Head { display: flex; justify-content: space-between; color: #999; font-size: 12px; margin-bottom: 10px; }
+.ModalOrderRow { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ModalOrderRow img { width: 40px; height: 40px; border-radius: 4px; object-fit: cover; }
+.ModalOrderRow .Name { font-size: 13px; }
+.ModalOrderRow .Sku { font-size: 10px; color: #999; }
+.ModalOrderRow .Sub { margin-left: auto; color: #2e7d32; font-weight: bold; font-size: 13px; }
+
+.ModalTotalRow { display: flex; justify-content: space-between; font-size: 13px; padding: 4px 0; }
+.ModalTotalRow.final { font-weight: bold; border-top: 1px solid #eee; margin-top: 8px; padding-top: 10px; }
+.ModalTotalRow.final span:last-child { color: #2e7d32; }
+
+.Modal .Note { background: #f4faf4; padding: 12px; border-radius: 5px; font-size: 12px; color: #555; margin: 15px 0; }
+.TrackBtn {
+    width: 100%; background: #2e7d32; color: #fff; border: none; padding: 12px;
+    border-radius: 5px; font-weight: bold; cursor: pointer; transition: background .2s;
+}
+.TrackBtn:hover { background: #256428; }
+
+.FooterTop {
+    display: grid; grid-template-columns: repeat(3, 1fr) 1.3fr; gap: 30px;
+    margin-top: 70px; padding: 40px; background: #fafafa; border-radius: 5px;
+}
+.FooterTop .IconCol .Circle {
+    width: 70px; height: 70px; border-radius: 50%; background: #e8f5e9;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 15px; font-size: 26px;
+}
+.FooterTop .IconCol h4 { margin-bottom: 8px; }
+.FooterTop .IconCol p { color: #777; font-size: 13px; }
+.NewsLetter h4 { margin-bottom: 12px; }
+.NewsLetterForm { display: flex; margin-bottom: 12px; }
+.NewsLetterForm input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 4px 0 0 4px; outline: none; }
+.NewsLetterForm button {
+    background: #2e7d32; color: #fff; border: none; padding: 0 20px;
+    border-radius: 0 4px 4px 0; cursor: pointer; transition: background .2s;
+}
+.NewsLetterForm button:hover { background: #256428; }
+.NewsLetter p { color: #777; font-size: 13px; }
+
+.FooterAddress {
+    display: flex; justify-content: space-between; align-items: center;
+    background: #e8f5e9; padding: 20px 40px; margin-top: 15px; border-radius: 5px; flex-wrap: wrap; gap: 15px;
+}
+.FooterAddress .LogoSmall { display: flex; align-items: center; gap: 8px; font-weight: bold; color: #2e7d32; }
+.FooterAddress .Item { display: flex; align-items: center; gap: 8px; color: #444; font-size: 14px; }
+
+.FooterLinks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding: 40px; }
+.FooterLinks h4 { margin-bottom: 15px; }
+.FooterLinks li { color: #666; padding: 5px 0; font-size: 14px; cursor: pointer; transition: color .2s; }
+.FooterLinks li:hover { color: #2e7d32; }
+.SocialIcons { display: flex; gap: 10px; margin-bottom: 20px; }
+.SocialIcons span {
+    width: 32px; height: 32px; border: 1px solid #ddd; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 14px; cursor: pointer; transition: all .2s;
+}
+.SocialIcons span:hover { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+.PaymentIcons { display: flex; gap: 8px; }
+.PaymentIcons span { border: 1px solid #ddd; padding: 4px 8px; border-radius: 3px; font-size: 12px; }
+
+.Copyright { text-align: center; padding: 20px; color: #777; font-size: 13px; border-top: 1px solid #eee; }
+.CartDialog {
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    width: 380px;
+    max-width: 90vw;
+}
+.CartDialog::backdrop {
+    background: rgba(0,0,0,0.4);
+}
+.CartModalHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.CartModalClose {
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+.CartModalBody {
+    max-height: 300px;
+    overflow-y: auto;
+}
+.CartModalRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.CartModalRow img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.CartModalInfo {
+    flex: 1;
+}
+.CartModalInfo h4 {
+    font-size: 14px;
+    margin: 0;
+}
+.CartModalInfo p {
+    color: green;
+    margin: 0;
+    font-size: 13px;
+}
+.CartModalDelete {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.CartModalTotal {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 15px 0;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+.CartModalGo {
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.CartModalEmpty {
+    text-align: center;
+    color: #999;
+    padding: 20px 0;
+}
+.SearchBox {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 150px;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 200px;
+    z-index: 50;
+    background: white;
+}
+.SearchBox.show {
+    display: block;
+}
+
+.CategoryList li {
+    cursor: pointer;
+}
+.CategoryList li.active span:first-child {
+    color: green;
+    font-weight: bold;
+}
+
+.CartDialog {
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    width: 380px;
+    max-width: 90vw;
+}
+.CartDialog::backdrop {
+    background: rgba(0,0,0,0.4);
+}
+.CartModalHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.CartModalClose {
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+.CartModalBody {
+    max-height: 300px;
+    overflow-y: auto;
+}
+.CartModalRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.CartModalRow img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.CartModalInfo { flex: 1; }
+.CartModalInfo h4 { font-size: 14px; margin: 0; }
+.CartModalInfo p { color: green; margin: 0; font-size: 13px; }
+.CartModalDelete { border: none; background: none; cursor: pointer; }
+.CartModalTotal {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 15px 0;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+.CartModalGo {
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.CartModalEmpty {
+    text-align: center;
+    color: #999;
+    padding: 20px 0;
+}
+
+.Pagination span {
+    cursor: pointer;
+}
+.Overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+.Overlay.show {
+    display: flex;
+}
+.Modal {
+    background: white;
+    border-radius: 10px;
+    max-width: 520px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px;
+    position: relative;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .Container { max-width: 94%; }
+
+    .Header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 0;
+    }
+    .Nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 13px;
+    }
+    .Logo { font-size: 16px; }
+    .LoginBtn { padding: 8px 14px; font-size: 13px; }
+
+    .Hero {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+    .HeroText h1 { font-size: 26px; }
+    .HeroImg img { width: 220px; margin: 0 auto; }
+
+    .Main {
+        flex-direction: column;
+    }
+    .Sidebar {
+        width: 100%;
+    }
+
+    .ProductGrid,
+    .ProductGrid.Cols5 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .BlogGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .ProductDetails {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .Gallery {
+        flex-direction: column-reverse;
+    }
+    .Thumbs {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+    .MainImg {
+        width: 100%;
+        height: 280px;
+    }
+    .BuyRow {
+        flex-wrap: wrap;
+    }
+
+    .CartLayout {
+        flex-direction: column;
+    }
+    .CartTotals {
+        width: 100%;
+    }
+    .CartTable, .CartTable thead {
+        display: block;
+        width: 100%;
+    }
+    .CartTable tbody {
+        display: block;
+    }
+    .CartTable thead tr {
+        display: none;
+    }
+    .CartTable tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 0;
+    }
+    .ProductCell { width: 100%; }
+
+    .CheckoutLayout {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .FormRow {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .OrderBox {
+        width: 100%;
+    }
+
+    .FooterTop {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+    }
+    .FooterLinks {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px 20px;
+    }
+    .FooterAddress {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Modal, .CartDialog {
+        width: 92%;
+        padding: 18px;
+    }
+}

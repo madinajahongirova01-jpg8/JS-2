@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Applicant info</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="side">
+      <a href="./index.html" data-page="main">MAIN</a>
+      <a href="./index3.html" data-page="search">JOB SEARCH</a>
+      <a href="./index4.html" data-page="admin">ADMIN</a>
+      <a href="./index6.html" data-page="applicants">MANAGE APPLICANTS</a>
+    </div>
+
+    <div class="body">
+
+      <div class="crumb">
+        <a href="./index6.html">Manage applicants</a>
+        <span class="sep">›</span>
+        <span class="now">Info</span>
+      </div>
+
+      <div class="head">
+        <h1 id="name"></h1>
+        <a class="btn outline" href="./index6.html">BACK</a>
+      </div>
+
+      <div class="meta">
+        <div class="box">
+          <div class="tag">Role</div>
+          <div class="val" id="role"></div>
+        </div>
+        <div class="box">
+          <div class="tag">Email</div>
+          <div class="val" id="email"></div>
+        </div>
+        <div class="box">
+          <div class="tag">Phone</div>
+          <div class="val" id="phone"></div>
+        </div>
+        <div class="box">
+          <div class="tag">Location</div>
+          <div class="val" id="location"></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Address</h3>
+        <p id="address"></p>
+      </div>
+
+      <div class="block">
+        <h3>Cover letter</h3>
+        <p id="coverLetter"></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js8.js"></script>
+</body>
+</html>

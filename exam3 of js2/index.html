@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+
+</head>
+<body>
+    <dialog class="dialogDelete">
+        <form>
+            <h1>Shumo bovari dored</h1>
+            <button class="btnDelYes">yes</button>
+            <button class="btnDelNO">no</button>
+        </form>
+        </dialog>
+
+        <dialog class="dialogAdd">
+            <form class="formAdd">
+                <input type="file" placeholder="image">
+                <input type="text" placeholder="category">
+                <input type="text" placeholder="description">
+                <input type="text" placeholder="description">
+                <button type="submit">save</button>
+                <button type="button" class="closeAdd">close</button>
+            </form>
+        </dialog>
+
+        <dialog>
+            <form action="">
+                <input type="file" name="file" accept="image/*">
+                <input type="text" name="category">
+                <input type="text" name="description">
+                <input type="text" name="name">
+                <select name="status">
+                    <option value="true">online</option>
+                    <option value="false">offline</option>
+                </select>
+                <input type="text" name="price">
+                <button type="submit">save</button>
+                <button type="button" class="closeEdit">close</button>
+            </form>
+        </dialog>
+    <h1>Cards</h1>
+    <button class="adduser">Add user</button>
+    <h1>Transactions</h1>
+    <div>
+        <input type="text" class="search">
+        <select>
+            <option value="all">all</option>
+            <option value="online">online</option>
+            <option value="offline">offline</option>
+        </select>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Card</th>
+                    <th>Assigned to</th>
+                    <th>Status</th>
+                    <th>Total Used</th>
+                </tr>
+            </thead>
+            <tbody class="box"></tbody>
+        </table>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

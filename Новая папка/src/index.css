@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f3fa;
+  padding: 30px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.add {
+  background: #5b52e0;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 10px;
+}
+
+.box {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.box > div {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 6px 20px rgba(40, 30, 90, .07);
+  display: flex;
+  flex-direction: column;
+}
+
+.box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  background: #eee;
+}
+
+.box h1 {
+  font-size: 17px;
+  margin: 0 0 6px;
+  color: #1f1d2b;
+}
+
+.box p {
+  font-size: 13px;
+  color: #888;
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.box > div > button {
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 9px 0;
+  border-radius: 8px;
+  margin-top: 6px;
+}
+
+.del { background: #fde2e4; color: #b3261e; }
+
+.edit { background: #fdeec5; color: #91610a; }
+
+.info { background: #e3e1fb; color: #4943c2; }
+
+dialog {
+  border: none;
+  border-radius: 16px;
+  padding: 28px;
+  width: 360px;
+  max-width: 90vw;
+}
+dialog::backdrop {
+  background: rgba(20, 16, 40, .45);
+}
+
+dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+dialog input[type="text"],
+dialog input[type="file"] {
+  padding: 11px 14px;
+  border: 1.5px solid #e7e5f3;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+dialog input[type="text"]:focus {
+  border-color: #5b52e0;
+}
+
+dialog form > button {
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 0;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+
+dialog button[type="submit"] {
+  background: #5b52e0;
+  color: #fff;
+}
+
+dialog .cancel,
+dialog .close {
+  background: #f1f0fa;
+  color: #4b4860;
+}
+
+.dialogInfo {
+  text-align: left;
+}
+.dialogInfo .infoImage {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  background: #eee;
+}
+.dialogInfo .infoName {
+  font-size: 20px;
+  margin: 0 0 8px;
+  color: #1f1d2b;
+}
+.dialogInfo .infoDesc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+.dialogInfo .closeInfo {
+  width: 100%;
+  border: none;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 0;
+  border-radius: 8px;
+  background: #f1f0fa;
+  color: #4b4860;
+}

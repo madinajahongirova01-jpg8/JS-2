@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    { "id": 1, "title": "Software Engineer", "desc": "Build web apps.", "level": "Senior" },
+    { "id": 2, "title": "Backend Engineer", "desc": "Build APIs.", "level": "Mid" },
+    { "id": 3, "title": "Frontend Developer", "desc": "Build UI.", "level": "Junior" },
+    { "id": 4, "title": "DevOps Engineer", "desc": "Manage servers.", "level": "Senior" },
+    { "id": 5, "title": "UI Designer", "desc": "Design screens.", "level": "Mid" },
+    { "id": 6, "title": "QA Engineer", "desc": "Test software.", "level": "Junior" }
+  ]
+}

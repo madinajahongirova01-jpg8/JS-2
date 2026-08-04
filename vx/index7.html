@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Applicant details</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="side">
+      <a href="./index.html" data-page="main">MAIN</a>
+      <a href="./index3.html" data-page="search">JOB SEARCH</a>
+      <a href="./index4.html" data-page="admin">ADMIN</a>
+      <a href="./index6.html" data-page="applicants">MANAGE APPLICANTS</a>
+    </div>
+
+    <div class="body">
+
+      <div class="profile">
+        <div class="avatar" id="avatar">?</div>
+        <div>
+          <div class="name" id="name"></div>
+          <span class="pill" id="role"></span>
+        </div>
+        <div class="acts">
+          <a class="btn outline" href="./index6.html">BACK</a>
+          <button class="btn blue" id="respondBtn">RESPOND</button>
+        </div>
+      </div>
+
+      <hr class="line">
+
+      <div class="formbox">
+        <div class="row">
+          <div class="group readonly">
+            <label>First name</label>
+            <input id="firstName" type="text" readonly>
+          </div>
+          <div class="group readonly">
+            <label>Last name</label>
+            <input id="lastName" type="text" readonly>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group readonly">
+            <label>Email</label>
+            <input id="email" type="text" readonly>
+          </div>
+          <div class="group readonly">
+            <label>Phone number</label>
+            <input id="phone" type="text" readonly>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide readonly">
+            <label>Location</label>
+            <input id="location" type="text" readonly>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide readonly">
+            <label>Address</label>
+            <textarea id="address" readonly></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Cover letter</h3>
+        <p id="coverLetter"></p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js7.js"></script>
+</body>
+</html>

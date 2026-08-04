@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>comfy | Products</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./products.html">Products</a>
+      <a href="./about.html">About</a>
+    </nav>
+    <div class="logo">comfy</div>
+    <button class="cart-btn" id="cartBtn">
+      
+    </button>
+  </header>
+
+  <div class="breadcrumb">Home <span>/ Products</span></div>
+
+  <div class="products-layout">
+
+    <aside class="sidebar">
+      <input type="text" id="searchInput" placeholder="Search...">
+
+      <h4>Company</h4>
+      <ul class="company-list">
+        <li><label><input type="checkbox" value="all" checked> All</label></li>
+        <li><label><input type="checkbox" value="Ikea"> Ikea</label></li>
+        <li><label><input type="checkbox" > Marcos</label></li>
+        <li><label><input type="checkbox" > Caressa</label></li>
+        <li><label><input type="checkbox" > Liddy</label></li>
+      </ul>
+    </aside>
+
+    <div class="grid" id="productGrid">
+
+      <a class="product-card" data-company="Ikea" data-price="9.99" data-name="high-back bench" href="./product.html?id=1">
+        <img src="https://picsum.photos/seed/bench1/500/400" alt="High-Back Bench">
+        <h3>High-Back Bench</h3>
+        <p>$9.99</p>
+      </a>
+
+      <a class="product-card" data-company="Marcos" data-price="79.99" data-name="albany table" href="./product.html?id=2">
+        <img src="https://picsum.photos/seed/sofa2/500/400" alt="Albany Table">
+        <h3>Albany Table</h3>
+        <p>$79.99</p>
+      </a>
+
+      <a class="product-card" data-company="Caressa" data-price="25.99" data-name="accent chair" href="./product.html?id=3">
+        <img src="https://picsum.photos/seed/chair3/500/400" alt="Accent Chair">
+        <h3>Accent Chair</h3>
+        <p>$25.99</p>
+      </a>
+
+      <a class="product-card" data-company="Liddy" data-price="45.99" data-name="wooden table" href="./product.html?id=4">
+        <img src="https://picsum.photos/seed/table4/500/400" alt="Wooden Table">
+        <h3>Wooden Table</h3>
+        <p>$45.99</p>
+      </a>
+
+      <a class="product-card" data-company="Ikea" data-price="6.99" data-name="dining table" href="./product.html?id=5">
+        <img src="https://picsum.photos/seed/dining5/500/400" alt="Dining Table">
+        <h3>Dining Table</h3>
+        <p>$6.99</p>
+      </a>
+
+      <a class="product-card" data-company="Marcos" data-price="69.99" data-name="sofa set" href="./product.html?id=6">
+        <img src="https://picsum.photos/seed/sofaset6/500/400" alt="Sofa Set">
+        <h3>Sofa Set</h3>
+        <p>$69.99</p>
+      </a>
+
+      <a class="product-card" data-company="Caressa" data-price="8.99" data-name="modern bookshelf" href="./product.html?id=7">
+        <img src="https://picsum.photos/seed/shelf7/500/400" alt="Modern Bookshelf">
+        <h3>Modern Bookshelf</h3>
+        <p>$8.99</p>
+      </a>
+
+      <a class="product-card" data-company="Liddy" data-price="21.99" data-name="emperor bed" href="./product.html?id=8">
+        <img src="https://picsum.photos/seed/bed8/500/400" alt="Emperor Bed">
+        <h3>Emperor Bed</h3>
+        <p>$21.99</p>
+      </a>
+
+      <a class="product-card" data-company="Ikea" data-price="39.95" data-name="utopia sofa" href="./product.html?id=9">
+        <img src="https://picsum.photos/seed/utopia9/500/400" alt="Utopia Sofa">
+        <h3>Utopia Sofa</h3>
+        <p>$39.95</p>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ---------- Cart drawer ---------- -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="">
+    <div class="cart-drawer-header">
+      <h2>Your Bag</h2>
+      <button class="cart-close" id="cartCloseBtn">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn-primary">CHECKOUT</button>
+    </div>
+  </div>
+
+  <footer></footer>
+
+  <script type="module" src="./js/products.js"></script>
+</body>
+</html>

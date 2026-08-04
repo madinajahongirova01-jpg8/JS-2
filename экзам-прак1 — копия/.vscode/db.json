@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "id": 1, "name": "John Smith", "email": "john.smith@gmail.com", "avatar": "https://i.pravatar.cc/150?img=1" },
+    { "id": 2, "name": "Emily Johnson", "email": "emily.johnson@gmail.com", "avatar": "https://i.pravatar.cc/150?img=2" },
+    { "id": 3, "name": "Michael Brown", "email": "michael.brown@gmail.com", "avatar": "https://i.pravatar.cc/150?img=3" },
+    { "id": 4, "name": "Sarah Davis", "email": "sarah.davis@gmail.com", "avatar": "https://i.pravatar.cc/150?img=4" },
+    { "id": 5, "name": "James Wilson", "email": "james.wilson@gmail.com", "avatar": "https://i.pravatar.cc/150?img=5" },
+    { "id": 6, "name": "Olivia Taylor", "email": "olivia.taylor@gmail.com", "avatar": "https://i.pravatar.cc/150?img=6" }
+  ]
+}

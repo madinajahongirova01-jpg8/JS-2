@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index1.css">
+</head>
+<body>
+    <h1>Users Management</h1>
+    <div>
+        <input type="text" class="search" placeholder="Search...">
+        <button class="add">+ Add</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <td>ID</td>
+                <td>Avatar</td>
+                <td>Name</td>
+                <td>Status</td>
+                <td>Actions</td>
+            </tr>
+        </thead>
+        <tbody class="tbody"></tbody>
+    </table>
+
+    <dialog class="dialogEdit">
+        <input type="text" class="inpImg" placeholder="Image URL">
+        <input type="text" class="inpName" placeholder="Name">
+        <input type="text" class="inpEmail" placeholder="Email">
+        <select class="inpStatus">
+            <option value="true">Verified</option>
+            <option value="false">Rejected</option>
+        </select>
+        <button class="saveEdit">Save</button>
+        <button class="saveClose">Close</button>
+    </dialog>
+
+    <dialog class="dialogAdd">
+        <input type="text" class="addImg" placeholder="Image URL">
+        <input type="text" class="addName" placeholder="Name">
+        <input type="text" class="addEmail" placeholder="Email">
+        <select class="addStatus">
+            <option value="true">Verified</option>
+            <option value="false">Rejected</option>
+        </select>
+        <button class="save">Save</button>
+        <button class="close">Close</button>
+    </dialog>
+
+    <dialog class="dialogInfo"></dialog>
+
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>comfy | Product</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./products.html">Products</a>
+      <a href="./about.html">About</a>
+    </nav>
+    <div class="logo">comfy</div>
+    <button class="cart-btn" id="cartBtn">
+      
+    </button>
+  </header>
+
+  <div class="breadcrumb">Home <span>/ <span id="breadcrumbName">Product</span></span></div>
+
+  <div class="product-detail">
+    <img id="productImage" src="" alt="">
+
+    <div class="info">
+      <h1 id="productName"></h1>
+      <p class="by">BY <span id="productCompany"></span></p>
+
+
+      <p class="price" id="productPrice"></p>
+      <p class="desc" id="productDesc"></p>
+
+      <button class="btn-primary" id="addToCartBtn">ADD TO CART</button>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="">
+    <div class="cart-drawer-header">
+      <h2>Your Bag</h2>
+      <button class="cart-close" id="cartCloseBtn">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn-primary">CHECKOUT</button>
+    </div>
+  </div>
+
+  <footer></footer>
+
+  <script type="module" src="./js/product-detail.js"></script>
+</body>
+</html>

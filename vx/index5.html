@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="side">
+      <a href="./index.html" data-page="main">MAIN</a>
+      <a href="./index3.html" data-page="search">JOB SEARCH</a>
+      <a href="./index4.html" data-page="admin">ADMIN</a>
+      <a href="./index6.html" data-page="applicants">MANAGE APPLICANTS</a>
+    </div>
+
+    <div class="body">
+
+      <div class="crumb">
+        <a href="./index4.html">Admin</a>
+        <span class="sep">›</span>
+        <a href="./index4.html">Job Ads</a>
+        <span class="sep">›</span>
+        <span class="now" id="crumbNow">New job</span>
+      </div>
+
+      <div class="head">
+        <h1>Details</h1>
+        <div>
+          <a class="btn" href="./index4.html">CANCEL</a>
+          <button class="btn blue" id="saveBtn">SAVE</button>
+        </div>
+      </div>
+
+      <div class="formbox">
+        <div class="row">
+          <div class="group">
+            <label>Title</label>
+            <input id="title" type="text" placeholder="Title">
+          </div>
+          <div class="group">
+            <label>Closing date</label>
+            <input id="closingDate" type="text" placeholder="DD/MM/YYYY">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group">
+            <label>Category</label>
+            <select id="category">
+              <option value="Frontend">Frontend</option>
+              <option value="Backend">Backend</option>
+            </select>
+          </div>
+          <div class="group">
+            <label>Level</label>
+            <select id="level">
+              <option value="Junior">Junior</option>
+              <option value="Middle">Middle</option>
+              <option value="Senior">Senior</option>
+              <option value="Full-stack">Full-stack</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group">
+            <label>Phone number</label>
+            <input id="phone" type="text" placeholder="Phone number">
+          </div>
+          <div class="group">
+            <label>Location</label>
+            <input id="location" type="text" placeholder="Location">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide">
+            <label>Description</label>
+            <textarea id="description" placeholder="Description"></textarea>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide">
+            <label>Essential criteria</label>
+            <textarea id="essential" placeholder="Essential criteria"></textarea>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide">
+            <label>Desirable criteria</label>
+            <textarea id="desirable" placeholder="Desirable criteria"></textarea>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="group wide">
+            <label>Benefits</label>
+            <textarea id="benefits" placeholder="Benefits"></textarea>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script type="module" src="./js5.js"></script>
+</body>
+</html>

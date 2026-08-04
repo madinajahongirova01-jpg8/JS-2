@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenShop - Cart</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="Container">
+    <header class="Header">
+        <div class="Logo"><span>🌱</span><span>GREENSHOP</span></div>
+        <nav class="Nav">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="#">Plant Care</a>
+            <a href="#">Blogs</a>
+        </nav>
+        <div class="Actions">
+            <button class="IconBtn">🔍</button>
+            <button class="IconBtn">🛒<span class="Badge">0</span></button>
+            <button class="LoginBtn">Login</button>
+        </div>
+    </header>
+
+    <div class="Breadcrumb">
+        <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span class="current">Shopping Cart</span>
+    </div>
+
+    <div class="CartLayout">
+        <table class="CartTable" id="CartTable">
+            <thead>
+                <tr>
+                    <th>Products</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="ProductCell">
+                            <img src="/img/01 1.png" >
+                            <div>
+                                <div>Barberton Daisy</div>
+                                <div class="Sku">SKU: 1995751877966</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="PriceCell">$119.00</td>
+                    <td>
+                        <div class="QtyBox">
+                            <button>−</button>
+                            <span>2</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td class="TotalCell">$238.00</td>
+                    <td><button class="DeleteBtn">🗑️</button></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ProductCell">
+                             <img src="/img/01 1.png" >
+                            <div>
+                                <div>Blushing Bromeliad</div>
+                                <div class="Sku">SKU: 1995751857065</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="PriceCell">$139.00</td>
+                    <td>
+                        <div class="QtyBox">
+                            <button>−</button>
+                            <span>6</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td class="TotalCell">$834.00</td>
+                    <td><button class="DeleteBtn">🗑</button></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="ProductCell">
+                            <img src="/img/Group 41.png">
+                            <div>
+                                <div>Aluminum Plant</div>
+                                <div class="Sku">SKU: 1995751877786</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="PriceCell">$179.00</td>
+                    <td>
+                        <div class="QtyBox">
+                            <button>−</button>
+                            <span>9</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td class="TotalCell">$1,611.00</td>
+                    <td><button class="DeleteBtn">🗑</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="CartTotals">
+            <h3>Cart Totals</h3>
+            <p style="color:#666; font-size:14px; margin-bottom:10px;">Coupon Apply</p>
+            <div class="CouponRow">
+                <input type="text" placeholder="Enter coupon code here...">
+                <button>Apply</button>
+            </div>
+            <div class="TotalsRow"><span>Subtotal</span><span>$2,683.00</span></div>
+            <div class="TotalsRow"><span>Coupon Discount</span><span>(-) 00.00</span></div>
+            <div class="TotalsRow"><span>Shipping</span><span>$16.00</span></div>
+            <div class="TotalsRow green"><span>View shipping charge</span><span></span></div>
+            <div class="TotalsRow final"><span>Total</span><span>$2,699.00</span></div>
+
+            <a href="checkout.html"><button class="CheckoutBtn">Proceed To Checkout</button></a>
+            <span class="ContinueLink">Continue Shopping</span>
+        </div>
+    </div>
+
+    <div class="Related">
+        <h2>You may be interested in</h2>
+        <div class="ProductGrid">
+            <div class="Card">
+                <img src="/img/image 1 (1).png">
+                <div class="CardInfo"><h4>Beach Spider Lily</h4><span class="CardPrice">$129.00</span></div>
+            </div>
+            <div class="Card">
+                <img src="/img/image 16.png" >
+                <div class="CardInfo"><h4>Blushing Bromeliad</h4><span class="CardPrice">$139.00</span></div>
+            </div>
+            <div class="Card">
+                <img src="/img/Group 41.png">
+                <div class="CardInfo"><h4>Aluminum Plant</h4><span class="CardPrice">$179.00</span></div>
+            </div>
+            <div class="Card">
+                <img src="/img/Group 44.png">
+                <div class="CardInfo"><h4>Bird's Nest Fern</h4><span class="CardPrice">$99.00</span></div>
+            </div>
+            <div class="Card">
+                <img src="/img/Group 42.png">
+                <div class="CardInfo"><h4>Chinese Evergreen</h4><span class="CardPrice">$39.00</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="FooterTop">
+        <div class="IconCol">
+            <div class="Circle">🌵</div>
+            <h4>Garden Care</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="IconCol">
+            <div class="Circle">🪴</div>
+            <h4>Plant Renovation</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="IconCol">
+            <div class="Circle">💧</div>
+            <h4>Watering Graden</h4>
+            <p>We are an online plant shop offering a wide range of cheap and trendy plants.</p>
+        </div>
+        <div class="NewsLetter">
+            <h4>Would you like to join newsletters?</h4>
+            <div class="NewsLetterForm">
+                <input type="email" placeholder="enter your email address...">
+                <button>Join</button>
+            </div>
+            <p>We usually post offers and challenges in newsletter. We're your online houseplant destination.</p>
+        </div>
+    </div>
+
+    <div class="FooterAddress">
+        <div class="LogoSmall">🌱 GREENSHOP</div>
+        <div class="Item">📍 70 West Buckingham Ave. Farmingdale, NY 11735</div>
+        <div class="Item">✉️ contact@greenshop.com</div>
+        <div class="Item">📞 +88 01911 717 490</div>
+    </div>
+
+    <div class="FooterLinks">
+        <div>
+            <h4>My Account</h4>
+            <ul><li>My Account</li><li>Our stores</li><li>Contact us</li><li>Career</li><li>Specials</li></ul>
+        </div>
+        <div>
+            <h4>Help & Guide</h4>
+            <ul><li>Help Center</li><li>How to Buy</li><li>Shipping & Delivery</li><li>Product Policy</li><li>How to Return</li></ul>
+        </div>
+        <div>
+            <h4>Categories</h4>
+            <ul><li>House Plants</li><li>Potter Plants</li><li>Seeds</li><li>Small Plants</li><li>Accessories</li></ul>
+        </div>
+        <div>
+            <h4>Social Media</h4>
+            <div class="SocialIcons"><span>f</span><span>ig</span><span>tw</span><span>in</span><span>yt</span></div>
+            <h4>We accept</h4>
+            <div class="PaymentIcons"><span>PayPal</span><span>MC</span><span>VISA</span><span>AMEX</span></div>
+        </div>
+    </div>
+
+    <div class="Copyright">© 2021 GreenShop. All Rights Reserved.</div>
+
+</div>
+    <script src="../js/cart.js"></script>
+</body>
+</html> 

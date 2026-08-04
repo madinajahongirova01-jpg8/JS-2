@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDo</title>
+  <!-- <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+    body { margin: 0; background: #f4f3fa; }
+
+    .top {
+      display: flex;
+      gap: 12px;
+      padding: 20px 30px;
+      align-items: center;
+    }
+    #search {
+      flex: 1;
+      padding: 11px 16px;
+      border: 1.5px solid #e7e5f3;
+      border-radius: 10px;
+      font-size: 14px;
+      outline: none;
+    }
+    #search:focus { border-color: #5b52e0; }
+
+    button {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      border: none;
+      border-radius: 8px;
+      padding: 11px 20px;
+    }
+
+    #addBtn { background: #5b52e0; color: #fff; }
+    #addBtn:hover { background: #4943c2; }
+
+    #delBtn { background: #f0455a; color: #fff; }
+    #delBtn:hover { background: #d83b4e; }
+
+    .box {
+      max-width: 900px;
+      margin: 0 auto 40px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0,0,0,.06);
+      overflow: hidden;
+    }
+
+    .todo-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 24px;
+      border-bottom: 1px solid #eee;
+    }
+    .todo-row img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #eee;
+    }
+    .todo-info { flex: 1; }
+    .todo-info h3 { margin: 0 0 4px; font-size: 16px; }
+    .todo-info p { margin: 0; font-size: 13px; color: #888; }
+
+    .todo-actions { display: flex; gap: 8px; }
+    .todo-actions button { font-size: 12px; padding: 8px 14px; }
+    .btn-delete { background: #fde2e4; color: #b3261e; }
+    .btn-edit { background: #fdeec5; color: #91610a; }
+    .btn-info { background: #e3e1fb; color: #4943c2; }
+
+    .todo-check { width: 18px; height: 18px; accent-color: #5b52e0; }
+
+    .empty-msg {
+      padding: 40px;
+      text-align: center;
+      color: #999;
+      font-size: 14px;
+    }
+
+    dialog {
+      border: none;
+      border-radius: 14px;
+      padding: 28px;
+      width: 380px;
+      max-width: 90vw;
+    }
+    dialog::backdrop { background: rgba(20,16,40,.4); }
+
+    dialog h2 { margin: 0 0 18px; font-size: 20px; }
+    dialog label { display: block; font-size: 12px; font-weight: 700; color: #888; margin: 14px 0 6px; }
+    dialog input[type="text"], dialog textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid #e7e5f3;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+    }
+    dialog textarea { min-height: 80px; resize: vertical; }
+
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+    .btn-cancel { background: #f1f0fa; color: #4b4860; }
+    .btn-save { background: #5b52e0; color: #fff; }
+
+    #infoDialog img { width: 100%; border-radius: 10px; margin-bottom: 14px; }
+    #infoDialog h2 { margin: 0 0 6px; }
+    #infoDialog p { color: #666; font-size: 14px; line-height: 1.5; }
+  </style> -->
+</head>
+<body>
+
+  <div class="top">
+    <input type="text" id="search" placeholder="Search by name...">
+    <button id="addBtn">+ Add</button>
+    <button id="delBtn">Del</button>
+  </div>
+
+  <div class="box" id="box"></div>
+
+  <dialog id="formDialog">
+    <h2 id="formTitle">Add ToDo</h2>
+    <form id="todoForm">
+      <label for="inpName">Name</label>
+      <input type="text" id="inpName" required>
+
+      <label for="inpDesc">Description</label>
+      <textarea id="inpDesc"></textarea>
+
+      <label for="inpImage">Image</label>
+      <input type="file" id="inpImage" accept="image/*">
+
+      <div class="dialog-actions">
+        <button type="button" class="btn-cancel" id="cancelBtn">Cancel</button>
+        <button type="submit" class="btn-save">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="infoDialog">
+    <img id="infoImage" src="" alt="" style="display:none;">
+    <h2 id="infoName"></h2>
+    <p id="infoDesc"></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn-cancel" id="infoCloseBtn">Close</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="../dist/main.js"></script>
+</body>
+</html>

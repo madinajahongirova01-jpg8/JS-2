@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="/src/main/index.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+<style>
+    img{
+        width: 200px;
+        height: 200px;
+    }
+    .search{
+        width: 250px;
+        height: 45px;
+        border-radius: 10px;
+        border: none;
+        background-color: rgb(228, 228, 228);
+        padding-left: 20px;
+    }
+</style>
+<body>  
+    <div class="all"> 
+    <input type="text" id="search" class="search" placeholder="Search by name...">
+    <div>
+    <button class="add">+ Add</button>
+    <button class="trash">Del </button>
+    </div>
+    </div> 
+    
+    <div class="box">
+    </div>
+    <dialog class="dialogAdd">
+<form class="formAdd">
+    <input type="file" name="file">
+    <input type="text" name="inpName" placeholder="Name">
+    <input type="text" name="inpEmail" placeholder="Email">
+<button type="submit">Save</button>
+<button type="button" class="close">Close</button>
+</form>
+    </dialog>
+
+ <script src="./js/dom.js" type="module"></script>
+    <script src="./js/main.js" type="module"></script>
+    </body>
+</html>

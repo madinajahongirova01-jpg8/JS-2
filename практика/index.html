@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      
+<script src="https://cdn.jsdelivr.net/npm/axios@1.18.0/dist/axios.min.js"></script>
+
+</head>
+<body>
+   <button class="add">Add +</button>
+    <table>
+        <thead>
+            <tr>
+                <td>id</td>
+                <td>Name</td>
+                <td>Age</td>
+                <td>actions</td>
+            </tr>
+        </thead>
+        <tbody class="tbody"></tbody>
+    </table>
+
+    <dialog id="dialogAdd">
+        <form id="form">
+            <input type="text" name="id" placeholder="ID">
+            <input type="text" name="name" placeholder="Name">
+            <input type="number" name="age" placeholder="Age">
+            <button type="submit">Submit</button>
+            <button  type="close">Close</button>
+        </form>
+    </dialog>
+
+<div>
+
+</div>
+     <dialog id="dialogEdit">
+        <form id="formedit">
+            <input type="text" name="id" placeholder="ID">
+            <input type="text" name="name" placeholder="Name">
+            <input type="number" name="age" placeholder="Age">
+            <button type="submit">Edit</button>
+            <button type="close">Close</button>
+        </form>
+    </dialog>
+    <script src="./index.js"></script>
+</body>
+</html>
